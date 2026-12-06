@@ -14,7 +14,12 @@ airplane mode.
 > for Meta AI glasses + a Snapdragon phone. Since then it has gained a second AI backend so it runs
 > on any recent Android phone (tested on a Pixel 10).
 
-<!-- Demo video: add the YouTube link here once it's published. -->
+### ▶ Demo (2 min, recorded in airplane mode)
+
+[![Memory Recall Assistant demo: recognizing John and recalling the last conversation, fully on-device](docs/demo-thumbnail.jpg)](https://youtu.be/1tv3BUGjEgk)
+
+*Click to watch on YouTube.* "John" is a StyleGAN2-generated face on a laptop screen; the same face and
+conversation are in [`test-assets/john/`](test-assets/john/) so you can reproduce the demo yourself.
 
 ---
 
