@@ -1,0 +1,12 @@
+Cue sheet for john_lines_only.mp3 - say the 'You' lines yourself in the gaps.
+
+0:01.0   You: Hey John! Good to see you. How have you been?
+0:06.0  John: Pretty good! I just got back from Philadelphia.
+0:10.6   You: Oh nice. What took you there?
+0:14.7  John: My grandson Leo graduated from college on Saturday.
+0:20.1   You: That's wonderful. What did he study?
+0:24.7  John: Mechanical engineering. He starts a job in Denver next month.
+0:30.4   You: You must be proud. How's your knee holding up?
+0:35.4  John: Much better since the surgery. I'm walking two miles every morning now.
+0:41.6   You: Good for you. Are we still on for chess on Thursday?
+0:46.9  John: Absolutely. Four o'clock at the library, and this time I'm bringing coffee.
