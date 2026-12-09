@@ -21,6 +21,11 @@ airplane mode.
 *Click to watch on YouTube.* "John" is a StyleGAN2-generated face on a laptop screen; the same face and
 conversation are in [`test-assets/john/`](test-assets/john/) so you can reproduce the demo yourself.
 
+### 📝 Read the story
+
+[**Who Was That Again? Building a Memory Aid That Never Leaves the Phone**](https://medium.com/@adityashah841/who-was-that-again-building-a-memory-aid-that-never-leaves-the-phone-ab0493434716)
+on Medium: why it had to run on the device, how it works, and what broke when it met a real phone.
+
 ---
 
 ## How it works (in one minute)
